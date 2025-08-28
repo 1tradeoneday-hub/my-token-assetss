@@ -1,0 +1,9 @@
+{
+    "name": "Tether USD",
+    "symbol": "USDT",
+    "decimals": 6,
+    "description": "Educational demo token deployed on BNB Smart Chain to simulate USDT visuals.",
+    "website": "https://usdt-demo.finance",
+    "explorer": "https://bscscan.com/token/0x8598225129ce7252623ff363515878Fa9b0af3c7",
+    "status": "active"
+}
